@@ -21,4 +21,6 @@ Diseño de interfaz para una app de foros académicos, enfocada en claridad visu
 
 [Ver diseño en Figma](https://www.figma.com/design/kwQtlyLQSHZK9XBSZuesDy/Foro-Lince?node-id=0-1&p=f&t=e4uDvBaQnfxJbU95-0)
 
+[Ver rediseño en Figma (2026)](https://www.figma.com/design/E51Per1zeJZo1zuE2E7TeA/ForoLince)
+
 [Ver proyecto expandido](./forolince/README.md) <!-- Ajusta esta ruta según tu estructura -->
