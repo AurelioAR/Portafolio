@@ -11,10 +11,10 @@ Diseño de interfaz para una app de foros académicos, enfocada en claridad visu
 - Interfaz intuitiva basada en navegación por pestañas.
 - Organización clara de categorías, publicaciones y respuestas.
 - Estética sobria con jerarquía visual bien definida para enfocarse en la lectura.
-- Componentes reutilizables para una implementación más eficiente.
+- Elementos consistentes entre pantallas para facilitar la implementación.
 
 ## Herramientas
-- Figma (Prototipo visual y componentes reutilizables)
+- Figma (Diseño de interfaz con auto layout)
 
 ## Vista Previa
 ![Forolince Preview](./assets/forolince-preview)
