@@ -47,6 +47,8 @@ Me interesa crear productos digitales funcionales, intuitivos y visualmente clar
 
 [Ver proyecto detallado](./proyectos/smartagenda/)
 
+[Ver prototipo interactivo](https://www.figma.com/proto/dwWRt2cja5oSAmWOvJkLOh/SmartAgenda?node-id=7-3&starting-point-node-id=7%3A3&scaling=scale-down&hide-ui=1)
+
 [Ver diseño en Figma](https://www.figma.com/design/dwWRt2cja5oSAmWOvJkLOh/SmartAgenda)
 
 ### Vista previa
@@ -64,6 +66,10 @@ Me interesa crear productos digitales funcionales, intuitivos y visualmente clar
 - Adaptación del diseño al estilo solicitado, manteniendo una estructura simple, ordenada y funcional.
 
 [Ver proyecto detallado](./proyectos/forolince/)
+
+[Ver prototipo interactivo: estudiante](https://www.figma.com/proto/E51Per1zeJZo1zuE2E7TeA/ForoLince?node-id=7-90&starting-point-node-id=7%3A90&scaling=scale-down&hide-ui=1)
+
+[Ver prototipo interactivo: administrador](https://www.figma.com/proto/E51Per1zeJZo1zuE2E7TeA/ForoLince?node-id=7-134&starting-point-node-id=7%3A134&scaling=scale-down&hide-ui=1)
 
 [Ver diseño en Figma](https://www.figma.com/design/E51Per1zeJZo1zuE2E7TeA/ForoLince)
 
